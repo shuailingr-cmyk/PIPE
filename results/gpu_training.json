@@ -1,0 +1,9 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 5090 D v2",
+  "lightgbm_gpu": true,
+  "selected_model_device": "GPU 0",
+  "device_ids": [
+    0
+  ],
+  "verified_with": "nvidia-smi and fitted LightGBM booster device_type"
+}

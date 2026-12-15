@@ -1,0 +1,5 @@
+{
+  "shap_additivity_max_error": 5.724274387830519e-10,
+  "test_explanation_n": 9218,
+  "permutation_repeats": 4
+}

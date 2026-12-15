@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+results/LightGBM_leaves*.txt
+results/training_table*.csv
+results/excluded_target_rows.csv
+results/model_comparison_partial.json

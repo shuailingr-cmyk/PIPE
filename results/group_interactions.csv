@@ -1,0 +1,46 @@
+﻿group_1,group_2,factor_1,factor_2,mean_abs_pair_interaction_pp,mean_signed_pair_pp,n,donor_repeats,repeat_sd_pp
+annealing,etl,Annealing temperature and time,Electron transport layer (ETL),0.9312135026570445,0.07020672105700061,384,4,0.03181729614956159
+composition,solvents,Perovskite composition,Solvents and antisolvents,0.906528520532215,-0.0739824900679978,384,4,0.05259199739830413
+composition,measurement,Perovskite composition,Measurement conditions and record type,0.8860578384087705,0.40352136397429045,384,4,0.0235432489029552
+composition,etl,Perovskite composition,Electron transport layer (ETL),0.8448625362393405,0.06737658320808065,384,4,0.035390871953293344
+solvents,annealing,Solvents and antisolvents,Annealing temperature and time,0.8060908696882275,0.05091005393444376,384,4,0.045260143438578426
+solvents,etl,Solvents and antisolvents,Electron transport layer (ETL),0.7875838557286493,-0.01816526830932887,384,4,0.014715493245597634
+composition,annealing,Perovskite composition,Annealing temperature and time,0.7660071127540903,0.10559219506477176,384,4,0.05763537256392819
+etl,measurement,Electron transport layer (ETL),Measurement conditions and record type,0.6722736539305151,0.20025985320641282,384,4,0.04244982918575904
+composition,htl,Perovskite composition,Hole transport layer (HTL),0.6131120140292077,0.01134705748470668,384,4,0.06508356915537387
+annealing,measurement,Annealing temperature and time,Measurement conditions and record type,0.6070464981788432,0.06529416686484503,384,4,0.024328971238492675
+etl,htl,Electron transport layer (ETL),Hole transport layer (HTL),0.5855159545738534,0.18500517975385353,384,4,0.018795963610425383
+annealing,htl,Annealing temperature and time,Hole transport layer (HTL),0.5651418998307495,0.028429027097544256,384,4,0.03341109509661478
+solvents,measurement,Solvents and antisolvents,Measurement conditions and record type,0.542763163142327,0.10657431707576233,384,4,0.027394053503109826
+solvents,htl,Solvents and antisolvents,Hole transport layer (HTL),0.5267546170551263,0.06828797945950056,384,4,0.018619545801992314
+annealing,geometry,Annealing temperature and time,"Device structure, thickness, and area",0.4653515034246592,0.03492025923080186,384,4,0.02022601805739929
+etl,geometry,Electron transport layer (ETL),"Device structure, thickness, and area",0.4458575065486887,0.0852791220885392,384,4,0.016101122012410766
+composition,geometry,Perovskite composition,"Device structure, thickness, and area",0.38976730064609205,0.03357214617558278,384,4,0.028855082606000344
+htl,measurement,Hole transport layer (HTL),Measurement conditions and record type,0.38457129971375387,-0.03927068097881189,384,4,0.03937821678944705
+solvents,geometry,Solvents and antisolvents,"Device structure, thickness, and area",0.3569300350024302,0.030880547764018745,384,4,0.030270628354584262
+htl,geometry,Hole transport layer (HTL),"Device structure, thickness, and area",0.3068051571427011,0.007421979550234825,384,4,0.015070996545404674
+htl,contacts,Hole transport layer (HTL),Substrate and electrodes,0.29907329224454715,0.2009265441745587,384,4,0.022509755285029392
+annealing,deposition,Annealing temperature and time,Deposition and processing atmosphere,0.29258036813479044,-0.011645920834130704,384,4,0.01485670789783762
+annealing,contacts,Annealing temperature and time,Substrate and electrodes,0.26179876331477175,0.023046917832948197,384,4,0.019083986794502864
+composition,contacts,Perovskite composition,Substrate and electrodes,0.2588914957203464,0.06095422474928855,384,4,0.012281939129694584
+geometry,measurement,"Device structure, thickness, and area",Measurement conditions and record type,0.25876003300002487,-0.0048167715334591485,384,4,0.0033300603271962286
+etl,contacts,Electron transport layer (ETL),Substrate and electrodes,0.2485799657246488,0.03394535340855803,384,4,0.01251886203103414
+additives,annealing,Additives,Annealing temperature and time,0.24300576623877676,0.008580220568890339,384,4,0.034780271788097075
+additives,etl,Additives,Electron transport layer (ETL),0.2375660111683473,0.026589795443123166,384,4,0.027021710870001867
+composition,additives,Perovskite composition,Additives,0.23497827454313738,0.020227695470368554,384,4,0.016688800009019126
+etl,deposition,Electron transport layer (ETL),Deposition and processing atmosphere,0.22382155067634857,0.0005676824762527009,384,4,0.008389653820586426
+solvents,contacts,Solvents and antisolvents,Substrate and electrodes,0.19545859566002308,0.003228767686104444,384,4,0.01400346838282193
+additives,solvents,Additives,Solvents and antisolvents,0.18736380371402817,0.006039129791412582,384,4,0.009856751665038183
+solvents,deposition,Solvents and antisolvents,Deposition and processing atmosphere,0.1806620285950957,0.021669026034279882,384,4,0.010492948983184827
+composition,deposition,Perovskite composition,Deposition and processing atmosphere,0.17309581910822427,0.0007327619244624986,384,4,0.008359173262233979
+contacts,measurement,Substrate and electrodes,Measurement conditions and record type,0.16583971559555555,0.008612444417174079,384,4,0.014777913256263259
+additives,measurement,Additives,Measurement conditions and record type,0.16350666520407,-0.038529189333339216,384,4,0.01368676746130538
+additives,htl,Additives,Hole transport layer (HTL),0.15335073101317634,0.002386601870196522,384,4,0.012240045991376541
+htl,deposition,Hole transport layer (HTL),Deposition and processing atmosphere,0.14682808363316852,-0.009136394728303071,384,4,0.011167078462998102
+deposition,measurement,Deposition and processing atmosphere,Measurement conditions and record type,0.14575928077518288,-0.004593702188483983,384,4,0.006164624818297036
+contacts,geometry,Substrate and electrodes,"Device structure, thickness, and area",0.14280695353266493,0.01037932346130462,384,4,0.009625274183341118
+deposition,geometry,Deposition and processing atmosphere,"Device structure, thickness, and area",0.14235191444593776,-0.005852346662528732,384,4,0.004929139187379323
+additives,geometry,Additives,"Device structure, thickness, and area",0.11949189050473252,0.008057580244026924,384,4,0.010188891643867085
+additives,contacts,Additives,Substrate and electrodes,0.08578034665439427,0.014083311755436664,384,4,0.00948448833922625
+contacts,deposition,Substrate and electrodes,Deposition and processing atmosphere,0.07308824272785998,-0.0010187955098046424,384,4,0.000763376267595508
+additives,deposition,Additives,Deposition and processing atmosphere,0.060950737034215295,-0.0018796947386751216,384,4,0.004215440923732725

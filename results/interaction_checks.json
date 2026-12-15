@@ -1,0 +1,9 @@
+{
+  "n": 384,
+  "donor_repeats": 4,
+  "method": "second_order_grouped_prediction_perturbation",
+  "additive_function_max_error": 6.661338147750939e-16,
+  "definition": "D_AB = f(x) - f(x with A from z) - f(x with B from z) + f(x with both A,B from z). Same observed donor z for both blocks. Rank by mean absolute D over 384 fixed test rows and four donor repeats. Units: PCE percentage points.",
+  "unsupported_backend": "Installed SHAP interaction backend cannot represent this LightGBM model with categorical splits (TreeEnsemble has no attribute values). Native LightGBM main SHAP remains exact.",
+  "uncertainty": "Perturbed combinations may be outside observed data support; not a SHAP interaction decomposition, causal effect, or significance test."
+}

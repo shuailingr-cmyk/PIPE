@@ -1,0 +1,7 @@
+{
+  "best_predictor": "LightGBM leaves255",
+  "explanation_model": "LightGBM leaves255",
+  "selection_rule": "Maximum validation R2, before opening test metrics",
+  "test_is_used_for_selection": false,
+  "explanation_reason": "Best validation LightGBM; exact native main SHAP plus grouped second-order prediction perturbations for interactions."
+}

@@ -1,0 +1,78 @@
+﻿feature,group,mean_abs_shap_pp,mean_shap_pp,group_label
+a_site_components__category,composition,0.8543813810283756,0.15085907886880048,Perovskite composition
+etl_material__category,etl,0.7562873165450882,0.0076471916511327035,Electron transport layer (ETL)
+a_FA_fraction,composition,0.746342441103411,-0.030243296925649428,Perovskite composition
+htl_material__category,htl,0.6989097677866863,0.03734646245385768,Hole transport layer (HTL)
+solvent_system__category,solvents,0.6923027563339053,0.005910540874178629,Solvents and antisolvents
+additives__category,additives,0.4461642684525634,0.013422635162788408,Additives
+antisolvent__category,solvents,0.433792214641006,0.017389810215197424,Solvents and antisolvents
+illumination_spectrum__category,measurement,0.39765686907134057,0.017084968701486646,Measurement conditions and record type
+anneal_time_min__category,annealing,0.3535821801267177,-0.01828023947599055,Annealing temperature and time
+x_site_components__category,composition,0.30851450665462826,0.04444851062922853,Perovskite composition
+anneal_temperature_C__category,annealing,0.2983157853150623,0.008630012148375669,Annealing temperature and time
+replicate_count,measurement,0.2740690156813798,-0.03606453024267488,Measurement conditions and record type
+b_Pb_fraction,composition,0.2733741383046254,0.028132414803658908,Perovskite composition
+chemical_formula__category,composition,0.24047715664948976,-0.060880674317091765,Perovskite composition
+active_area_cm2,geometry,0.23830779164346516,-0.02376015982522177,"Device structure, thickness, and area"
+etl_thickness_nm__category,etl,0.21999358968808697,0.01089399898527163,Electron transport layer (ETL)
+htl_material__contains_spiro,htl,0.2140235652283719,0.008197510856190481,Hole transport layer (HTL)
+scan_direction__category,measurement,0.1835414489321724,-0.0023801837497309532,Measurement conditions and record type
+perovskite_thickness_nm,geometry,0.1353839106177061,-0.012712890603417487,"Device structure, thickness, and area"
+electrode_material__category,contacts,0.13216785718577453,-0.034880313513728646,Substrate and electrodes
+scan_rate_mV_s,measurement,0.11726075211810214,0.00509292354285512,Measurement conditions and record type
+a_MA_fraction,composition,0.11181640315100541,-0.0341625795349157,Perovskite composition
+substrate__category,contacts,0.10981622967422074,-0.010151978431284533,Substrate and electrodes
+process_atmosphere__category,deposition,0.10031030925018211,0.0026477145574494085,Deposition and processing atmosphere
+htl_thickness_nm__category,htl,0.09150286164371924,0.004554188097938812,Hole transport layer (HTL)
+process_route__category,deposition,0.0856591401350875,-0.0053447253968479415,Deposition and processing atmosphere
+record_type__category,measurement,0.08549033256743038,0.0016236280437043212,Measurement conditions and record type
+etl_material__contains_pcbm,etl,0.07551878828882164,-0.01084751510493903,Electron transport layer (ETL)
+solvent_system__contains_dmso,solvents,0.07110506132978459,-0.009519700496680222,Solvents and antisolvents
+etl_material__contains_c60,etl,0.06403959640848832,-0.003265602219758679,Electron transport layer (ETL)
+illumination_intensity_mW_cm2,measurement,0.06368615118062287,0.014386743745740031,Measurement conditions and record type
+b_site_components__category,composition,0.05975474951735442,0.008039861692179491,Perovskite composition
+x_I_fraction,composition,0.05825811692978806,-0.0026323574225031923,Perovskite composition
+etl_material__contains_sno2,etl,0.05585676223473648,-0.003086286820808639,Electron transport layer (ETL)
+anneal_temperature_C__maximum_known,annealing,0.050344018033353505,-0.021004389988277583,Annealing temperature and time
+a_n_components,composition,0.048365278464107764,-0.03062882378100732,Perovskite composition
+anneal_time_min__maximum_known,annealing,0.04446998756047875,-0.007761494088459879,Annealing temperature and time
+anneal_time_min__last_known,annealing,0.041498755478629926,-0.010146546130575786,Annealing temperature and time
+anneal_temperature_C__last_known,annealing,0.036592291931400296,-0.011271986001229296,Annealing temperature and time
+htl_material__contains_ptaa,htl,0.03335062042285925,-0.000338971510803376,Hole transport layer (HTL)
+x_Br_fraction,composition,0.02952339772141687,-0.01738936670102934,Perovskite composition
+a_Cs_fraction,composition,0.026912568368846496,-0.007966808826194103,Perovskite composition
+solvent_system__contains_dmf,solvents,0.023623977707091053,-0.0010666256451345524,Solvents and antisolvents
+etl_material__contains_tio2,etl,0.023149818285418435,-0.0024601908783109944,Electron transport layer (ETL)
+x_n_components,composition,0.022552227381249335,-0.00372006176480456,Perovskite composition
+htl_material__contains_nio,htl,0.021334263264924283,-0.0026944444645020794,Hole transport layer (HTL)
+a_other_fraction,composition,0.01946618012900881,0.0004995151567065383,Perovskite composition
+solvent_system__contains_gbl,solvents,0.018302463141022636,-0.0012114010477262784,Solvents and antisolvents
+encapsulated__category,geometry,0.018298310726416408,-0.0004460073245685896,"Device structure, thickness, and area"
+anneal_temperature_C__stages,annealing,0.017897476090987047,-0.00044751716168438347,Annealing temperature and time
+device_architecture__category,geometry,0.015043908835159882,0.005349481025681997,"Device structure, thickness, and area"
+htl_material__contains_pacz,htl,0.01294694522602044,-0.002580901985922131,Hole transport layer (HTL)
+measurement_temperature_C,measurement,0.012207863743203793,-1.4804569148729842e-05,Measurement conditions and record type
+anneal_time_min__known_stages,annealing,0.012072383318445654,-0.0006642306647316494,Annealing temperature and time
+anneal_time_min__stages,annealing,0.011560097832142437,0.000376731310711069,Annealing temperature and time
+htl_material__contains_pedot,htl,0.011375733960973184,-0.0055258369510555955,Hole transport layer (HTL)
+anneal_temperature_C__known_stages,annealing,0.009996459335597297,0.0001439129074093903,Annealing temperature and time
+relative_humidity_pct,deposition,0.009780088472102023,0.001683721167065405,Deposition and processing atmosphere
+precursor_total_concentration_M,deposition,0.008889691526631341,-0.0019244710094677999,Deposition and processing atmosphere
+etl_material__contains_zno,etl,0.007355105236853168,-0.0005486040233374507,Electron transport layer (ETL)
+a_BA_fraction,composition,0.006931304704249293,-0.002686478086814652,Perovskite composition
+b_n_components,composition,0.006133103964432875,-0.0005894019976452151,Perovskite composition
+solvent_system__contains_ipa,solvents,0.005796775182349956,0.000302031369904103,Solvents and antisolvents
+b_Sn_fraction,composition,0.004582490688070704,-0.0029545965685992565,Perovskite composition
+b_other_fraction,composition,0.003884940607857799,-0.0008263748767141759,Perovskite composition
+x_other_fraction,composition,0.0026833221390491677,-0.000311268837794006,Perovskite composition
+b_Bi_fraction,composition,0.0009772536734332698,8.111748760479847e-05,Perovskite composition
+b_Sb_fraction,composition,0.0006677924628376877,0.0001389716440159493,Perovskite composition
+x_Cl_fraction,composition,0.0005888902532929728,2.757620470828716e-05,Perovskite composition
+a_Rb_fraction,composition,0.00040752856796818495,-2.0260081265557085e-05,Perovskite composition
+b_Ge_fraction,composition,0.0003795147670579987,-6.198728997577741e-05,Perovskite composition
+solvent_system__contains_nmp,solvents,0.0002910864606965159,-1.2746847582317819e-05,Solvents and antisolvents
+a_K_fraction,composition,0.0001585956883346642,-1.8513084306606462e-05,Perovskite composition
+x_F_fraction,composition,6.765330172557862e-05,1.5692013120803304e-05,Perovskite composition
+solvent_system__contains_acn,solvents,1.961137580956666e-05,-3.854200503424308e-06,Solvents and antisolvents
+a_PEA_fraction,composition,0.0,0.0,Perovskite composition
+measurement_method__category,measurement,0.0,0.0,Measurement conditions and record type

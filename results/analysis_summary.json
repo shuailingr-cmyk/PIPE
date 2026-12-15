@@ -1,0 +1,576 @@
+{
+  "data": {
+    "source_rows": 62592,
+    "usable_pce_rows": 61452,
+    "excluded_rows": 1140,
+    "exclusion_rule": "PCE must be a single finite scalar (optional % and approximation prefix), between 0 and 100. Multi-result/range statements are not assigned invented targets.",
+    "no_duplicate_detection": true,
+    "no_duplicate_removal": true,
+    "synthetic_rows_added": 0,
+    "synthetic_rows_by_split": {
+      "train": 0,
+      "validation": 0,
+      "test": 0
+    },
+    "validation_evaluation_n": 9218,
+    "test_evaluation_n": 9218,
+    "synthetic_generation": "No locally interpolated records are generated.",
+    "split": "Random rows: 70% train / 15% validation / 15% test; no source grouping",
+    "seed": 42,
+    "train_n": 43016,
+    "validation_n": 9218,
+    "test_n": 9218,
+    "feature_n": 77,
+    "categorical_n": 23,
+    "excluded_predictors": [
+      "voc_V",
+      "jsc_mA_cm2",
+      "fill_factor_pct",
+      "steady_state_pce_pct",
+      "hysteresis_index",
+      "eqe_integrated_jsc_mA_cm2",
+      "identifiers",
+      "source_id",
+      "source_location",
+      "notes",
+      "publication_date"
+    ],
+    "limitations": [
+      "Random row evaluation can share papers and related measurements across splits; it does not establish performance on unseen papers or laboratories.",
+      "Importance and interaction values describe predictive associations, not causal effects.",
+      "Missing additive data does not prove no additive was used.",
+      "Unknown precursor and stage details remain unknown; stage summaries mean last/max KNOWN stage only."
+    ],
+    "source_sha256": "c3e6a6ab606f82a794720b8531abecf68577ac871ab2619557d50babd7d34209"
+  },
+  "models": [
+    {
+      "model": "LightGBM leaves31",
+      "parameters": {
+        "num_leaves": 31,
+        "learning_rate": 0.04,
+        "min_child_samples": 35,
+        "reg_lambda": 4.0
+      },
+      "best_iteration": 5999,
+      "validation": {
+        "r2": 0.7983465132967976,
+        "mae_pp": 1.8651815575197348,
+        "rmse_pp": 2.6876560076504448
+      },
+      "seconds": 36.36961483955383,
+      "training_device": "GPU 0",
+      "training_rows": 43016,
+      "validation_rows": 9218,
+      "test": {
+        "r2": 0.8035714407444062,
+        "mae_pp": 1.8512440679568087,
+        "rmse_pp": 2.6547376019932165
+      },
+      "selected_on_validation": false
+    },
+    {
+      "model": "LightGBM leaves63",
+      "parameters": {
+        "num_leaves": 63,
+        "learning_rate": 0.035,
+        "min_child_samples": 25,
+        "reg_lambda": 5.0
+      },
+      "best_iteration": 3611,
+      "validation": {
+        "r2": 0.8024206525036293,
+        "mae_pp": 1.8259043569400744,
+        "rmse_pp": 2.6603672220717125
+      },
+      "seconds": 42.523069858551025,
+      "training_device": "GPU 0",
+      "training_rows": 43016,
+      "validation_rows": 9218,
+      "test": {
+        "r2": 0.8086230028515792,
+        "mae_pp": 1.8084971958673337,
+        "rmse_pp": 2.620379261216164
+      },
+      "selected_on_validation": false
+    },
+    {
+      "model": "LightGBM leaves127",
+      "parameters": {
+        "num_leaves": 127,
+        "learning_rate": 0.025,
+        "min_child_samples": 25,
+        "reg_lambda": 8.0
+      },
+      "best_iteration": 2715,
+      "validation": {
+        "r2": 0.8047319518956776,
+        "mae_pp": 1.807920643735578,
+        "rmse_pp": 2.644760849805378
+      },
+      "seconds": 60.165963649749756,
+      "training_device": "GPU 0",
+      "training_rows": 43016,
+      "validation_rows": 9218,
+      "test": {
+        "r2": 0.8101894292820488,
+        "mae_pp": 1.796194258416811,
+        "rmse_pp": 2.6096332857937887
+      },
+      "selected_on_validation": false
+    },
+    {
+      "model": "LightGBM leaves255",
+      "parameters": {
+        "num_leaves": 255,
+        "learning_rate": 0.02,
+        "min_child_samples": 40,
+        "reg_lambda": 12.0
+      },
+      "best_iteration": 2201,
+      "validation": {
+        "r2": 0.8051822308249204,
+        "mae_pp": 1.8015279025690716,
+        "rmse_pp": 2.6417097428368495
+      },
+      "seconds": 91.31965684890747,
+      "training_device": "GPU 0",
+      "training_rows": 43016,
+      "validation_rows": 9218,
+      "test": {
+        "r2": 0.8113923089990682,
+        "mae_pp": 1.7840933139252846,
+        "rmse_pp": 2.6013511757816636
+      },
+      "selected_on_validation": true
+    }
+  ],
+  "best_predictor": "LightGBM leaves255",
+  "explanation_model": "LightGBM leaves255",
+  "top_groups": [
+    {
+      "group": "composition",
+      "group_label": "Perovskite composition",
+      "mean_abs_group_shap_pp": 1.7649696156117156,
+      "permutation_mae_increase_pp": 1.543288327713305,
+      "permutation_sd_pp": 0.01480958708567086,
+      "features_n": 26
+    },
+    {
+      "group": "solvents",
+      "group_label": "Solvents and antisolvents",
+      "mean_abs_group_shap_pp": 0.9564138420471352,
+      "permutation_mae_increase_pp": 0.7127653458555117,
+      "permutation_sd_pp": 0.01171812503292469,
+      "features_n": 8
+    },
+    {
+      "group": "etl",
+      "group_label": "Electron transport layer (ETL)",
+      "mean_abs_group_shap_pp": 0.9129175174097967,
+      "permutation_mae_increase_pp": 0.9027444389473094,
+      "permutation_sd_pp": 0.003810551420599711,
+      "features_n": 7
+    },
+    {
+      "group": "htl",
+      "group_label": "Hole transport layer (HTL)",
+      "mean_abs_group_shap_pp": 0.8758008470290233,
+      "permutation_mae_increase_pp": 0.707131497932826,
+      "permutation_sd_pp": 0.007358801611225276,
+      "features_n": 7
+    },
+    {
+      "group": "measurement",
+      "group_label": "Measurement conditions and record type",
+      "mean_abs_group_shap_pp": 0.7719647771058379,
+      "permutation_mae_increase_pp": 0.7142002536000875,
+      "permutation_sd_pp": 0.009177958000896094,
+      "features_n": 8
+    },
+    {
+      "group": "annealing",
+      "group_label": "Annealing temperature and time",
+      "mean_abs_group_shap_pp": 0.6729774031992879,
+      "permutation_mae_increase_pp": 0.7022187030533491,
+      "permutation_sd_pp": 0.008295027946028405,
+      "features_n": 10
+    },
+    {
+      "group": "additives",
+      "group_label": "Additives",
+      "mean_abs_group_shap_pp": 0.4461642684525622,
+      "permutation_mae_increase_pp": 0.20861076495524938,
+      "permutation_sd_pp": 0.008176796706666574,
+      "features_n": 1
+    },
+    {
+      "group": "geometry",
+      "group_label": "Device structure, thickness, and area",
+      "mean_abs_group_shap_pp": 0.333717523612725,
+      "permutation_mae_increase_pp": 0.29892876183772965,
+      "permutation_sd_pp": 0.0029518935988769304,
+      "features_n": 4
+    },
+    {
+      "group": "contacts",
+      "group_label": "Substrate and electrodes",
+      "mean_abs_group_shap_pp": 0.20895279531899077,
+      "permutation_mae_increase_pp": 0.18642513053915238,
+      "permutation_sd_pp": 0.007082664633015492,
+      "features_n": 2
+    },
+    {
+      "group": "deposition",
+      "group_label": "Deposition and processing atmosphere",
+      "mean_abs_group_shap_pp": 0.15320031588992597,
+      "permutation_mae_increase_pp": 0.07997125652771786,
+      "permutation_sd_pp": 0.001184722863477712,
+      "features_n": 4
+    }
+  ],
+  "top_group_interactions": [
+    {
+      "group_1": "annealing",
+      "group_2": "etl",
+      "factor_1": "Annealing temperature and time",
+      "factor_2": "Electron transport layer (ETL)",
+      "mean_abs_pair_interaction_pp": 0.9312135026570445,
+      "mean_signed_pair_pp": 0.07020672105700061,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.03181729614956159
+    },
+    {
+      "group_1": "composition",
+      "group_2": "solvents",
+      "factor_1": "Perovskite composition",
+      "factor_2": "Solvents and antisolvents",
+      "mean_abs_pair_interaction_pp": 0.906528520532215,
+      "mean_signed_pair_pp": -0.0739824900679978,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.05259199739830413
+    },
+    {
+      "group_1": "composition",
+      "group_2": "measurement",
+      "factor_1": "Perovskite composition",
+      "factor_2": "Measurement conditions and record type",
+      "mean_abs_pair_interaction_pp": 0.8860578384087705,
+      "mean_signed_pair_pp": 0.40352136397429045,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.0235432489029552
+    },
+    {
+      "group_1": "composition",
+      "group_2": "etl",
+      "factor_1": "Perovskite composition",
+      "factor_2": "Electron transport layer (ETL)",
+      "mean_abs_pair_interaction_pp": 0.8448625362393405,
+      "mean_signed_pair_pp": 0.06737658320808065,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.035390871953293344
+    },
+    {
+      "group_1": "solvents",
+      "group_2": "annealing",
+      "factor_1": "Solvents and antisolvents",
+      "factor_2": "Annealing temperature and time",
+      "mean_abs_pair_interaction_pp": 0.8060908696882275,
+      "mean_signed_pair_pp": 0.05091005393444376,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.045260143438578426
+    },
+    {
+      "group_1": "solvents",
+      "group_2": "etl",
+      "factor_1": "Solvents and antisolvents",
+      "factor_2": "Electron transport layer (ETL)",
+      "mean_abs_pair_interaction_pp": 0.7875838557286493,
+      "mean_signed_pair_pp": -0.01816526830932887,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.014715493245597634
+    },
+    {
+      "group_1": "composition",
+      "group_2": "annealing",
+      "factor_1": "Perovskite composition",
+      "factor_2": "Annealing temperature and time",
+      "mean_abs_pair_interaction_pp": 0.7660071127540903,
+      "mean_signed_pair_pp": 0.10559219506477176,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.05763537256392819
+    },
+    {
+      "group_1": "etl",
+      "group_2": "measurement",
+      "factor_1": "Electron transport layer (ETL)",
+      "factor_2": "Measurement conditions and record type",
+      "mean_abs_pair_interaction_pp": 0.6722736539305151,
+      "mean_signed_pair_pp": 0.20025985320641282,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.04244982918575904
+    },
+    {
+      "group_1": "composition",
+      "group_2": "htl",
+      "factor_1": "Perovskite composition",
+      "factor_2": "Hole transport layer (HTL)",
+      "mean_abs_pair_interaction_pp": 0.6131120140292077,
+      "mean_signed_pair_pp": 0.01134705748470668,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.06508356915537387
+    },
+    {
+      "group_1": "annealing",
+      "group_2": "measurement",
+      "factor_1": "Annealing temperature and time",
+      "factor_2": "Measurement conditions and record type",
+      "mean_abs_pair_interaction_pp": 0.6070464981788432,
+      "mean_signed_pair_pp": 0.06529416686484503,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.024328971238492675
+    },
+    {
+      "group_1": "etl",
+      "group_2": "htl",
+      "factor_1": "Electron transport layer (ETL)",
+      "factor_2": "Hole transport layer (HTL)",
+      "mean_abs_pair_interaction_pp": 0.5855159545738534,
+      "mean_signed_pair_pp": 0.18500517975385353,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.018795963610425383
+    },
+    {
+      "group_1": "annealing",
+      "group_2": "htl",
+      "factor_1": "Annealing temperature and time",
+      "factor_2": "Hole transport layer (HTL)",
+      "mean_abs_pair_interaction_pp": 0.5651418998307495,
+      "mean_signed_pair_pp": 0.028429027097544256,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.03341109509661478
+    },
+    {
+      "group_1": "solvents",
+      "group_2": "measurement",
+      "factor_1": "Solvents and antisolvents",
+      "factor_2": "Measurement conditions and record type",
+      "mean_abs_pair_interaction_pp": 0.542763163142327,
+      "mean_signed_pair_pp": 0.10657431707576233,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.027394053503109826
+    },
+    {
+      "group_1": "solvents",
+      "group_2": "htl",
+      "factor_1": "Solvents and antisolvents",
+      "factor_2": "Hole transport layer (HTL)",
+      "mean_abs_pair_interaction_pp": 0.5267546170551263,
+      "mean_signed_pair_pp": 0.06828797945950056,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.018619545801992314
+    },
+    {
+      "group_1": "annealing",
+      "group_2": "geometry",
+      "factor_1": "Annealing temperature and time",
+      "factor_2": "Device structure, thickness, and area",
+      "mean_abs_pair_interaction_pp": 0.4653515034246592,
+      "mean_signed_pair_pp": 0.03492025923080186,
+      "n": 384,
+      "donor_repeats": 4,
+      "repeat_sd_pp": 0.02022601805739929
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "a_site_components__category",
+      "group": "composition",
+      "mean_abs_shap_pp": 0.8543813810283756,
+      "mean_shap_pp": 0.15085907886880048,
+      "group_label": "Perovskite composition"
+    },
+    {
+      "feature": "etl_material__category",
+      "group": "etl",
+      "mean_abs_shap_pp": 0.7562873165450882,
+      "mean_shap_pp": 0.0076471916511327035,
+      "group_label": "Electron transport layer (ETL)"
+    },
+    {
+      "feature": "a_FA_fraction",
+      "group": "composition",
+      "mean_abs_shap_pp": 0.746342441103411,
+      "mean_shap_pp": -0.030243296925649428,
+      "group_label": "Perovskite composition"
+    },
+    {
+      "feature": "htl_material__category",
+      "group": "htl",
+      "mean_abs_shap_pp": 0.6989097677866863,
+      "mean_shap_pp": 0.03734646245385768,
+      "group_label": "Hole transport layer (HTL)"
+    },
+    {
+      "feature": "solvent_system__category",
+      "group": "solvents",
+      "mean_abs_shap_pp": 0.6923027563339053,
+      "mean_shap_pp": 0.005910540874178629,
+      "group_label": "Solvents and antisolvents"
+    },
+    {
+      "feature": "additives__category",
+      "group": "additives",
+      "mean_abs_shap_pp": 0.4461642684525634,
+      "mean_shap_pp": 0.013422635162788408,
+      "group_label": "Additives"
+    },
+    {
+      "feature": "antisolvent__category",
+      "group": "solvents",
+      "mean_abs_shap_pp": 0.433792214641006,
+      "mean_shap_pp": 0.017389810215197424,
+      "group_label": "Solvents and antisolvents"
+    },
+    {
+      "feature": "illumination_spectrum__category",
+      "group": "measurement",
+      "mean_abs_shap_pp": 0.39765686907134057,
+      "mean_shap_pp": 0.017084968701486646,
+      "group_label": "Measurement conditions and record type"
+    },
+    {
+      "feature": "anneal_time_min__category",
+      "group": "annealing",
+      "mean_abs_shap_pp": 0.3535821801267177,
+      "mean_shap_pp": -0.01828023947599055,
+      "group_label": "Annealing temperature and time"
+    },
+    {
+      "feature": "x_site_components__category",
+      "group": "composition",
+      "mean_abs_shap_pp": 0.30851450665462826,
+      "mean_shap_pp": 0.04444851062922853,
+      "group_label": "Perovskite composition"
+    },
+    {
+      "feature": "anneal_temperature_C__category",
+      "group": "annealing",
+      "mean_abs_shap_pp": 0.2983157853150623,
+      "mean_shap_pp": 0.008630012148375669,
+      "group_label": "Annealing temperature and time"
+    },
+    {
+      "feature": "replicate_count",
+      "group": "measurement",
+      "mean_abs_shap_pp": 0.2740690156813798,
+      "mean_shap_pp": -0.03606453024267488,
+      "group_label": "Measurement conditions and record type"
+    },
+    {
+      "feature": "b_Pb_fraction",
+      "group": "composition",
+      "mean_abs_shap_pp": 0.2733741383046254,
+      "mean_shap_pp": 0.028132414803658908,
+      "group_label": "Perovskite composition"
+    },
+    {
+      "feature": "chemical_formula__category",
+      "group": "composition",
+      "mean_abs_shap_pp": 0.24047715664948976,
+      "mean_shap_pp": -0.060880674317091765,
+      "group_label": "Perovskite composition"
+    },
+    {
+      "feature": "active_area_cm2",
+      "group": "geometry",
+      "mean_abs_shap_pp": 0.23830779164346516,
+      "mean_shap_pp": -0.02376015982522177,
+      "group_label": "Device structure, thickness, and area"
+    },
+    {
+      "feature": "etl_thickness_nm__category",
+      "group": "etl",
+      "mean_abs_shap_pp": 0.21999358968808697,
+      "mean_shap_pp": 0.01089399898527163,
+      "group_label": "Electron transport layer (ETL)"
+    },
+    {
+      "feature": "htl_material__contains_spiro",
+      "group": "htl",
+      "mean_abs_shap_pp": 0.2140235652283719,
+      "mean_shap_pp": 0.008197510856190481,
+      "group_label": "Hole transport layer (HTL)"
+    },
+    {
+      "feature": "scan_direction__category",
+      "group": "measurement",
+      "mean_abs_shap_pp": 0.1835414489321724,
+      "mean_shap_pp": -0.0023801837497309532,
+      "group_label": "Measurement conditions and record type"
+    },
+    {
+      "feature": "perovskite_thickness_nm",
+      "group": "geometry",
+      "mean_abs_shap_pp": 0.1353839106177061,
+      "mean_shap_pp": -0.012712890603417487,
+      "group_label": "Device structure, thickness, and area"
+    },
+    {
+      "feature": "electrode_material__category",
+      "group": "contacts",
+      "mean_abs_shap_pp": 0.13216785718577453,
+      "mean_shap_pp": -0.034880313513728646,
+      "group_label": "Substrate and electrodes"
+    },
+    {
+      "feature": "scan_rate_mV_s",
+      "group": "measurement",
+      "mean_abs_shap_pp": 0.11726075211810214,
+      "mean_shap_pp": 0.00509292354285512,
+      "group_label": "Measurement conditions and record type"
+    },
+    {
+      "feature": "a_MA_fraction",
+      "group": "composition",
+      "mean_abs_shap_pp": 0.11181640315100541,
+      "mean_shap_pp": -0.0341625795349157,
+      "group_label": "Perovskite composition"
+    },
+    {
+      "feature": "substrate__category",
+      "group": "contacts",
+      "mean_abs_shap_pp": 0.10981622967422074,
+      "mean_shap_pp": -0.010151978431284533,
+      "group_label": "Substrate and electrodes"
+    },
+    {
+      "feature": "process_atmosphere__category",
+      "group": "deposition",
+      "mean_abs_shap_pp": 0.10031030925018211,
+      "mean_shap_pp": 0.0026477145574494085,
+      "group_label": "Deposition and processing atmosphere"
+    },
+    {
+      "feature": "htl_thickness_nm__category",
+      "group": "htl",
+      "mean_abs_shap_pp": 0.09150286164371924,
+      "mean_shap_pp": 0.004554188097938812,
+      "group_label": "Hole transport layer (HTL)"
+    }
+  ]
+}

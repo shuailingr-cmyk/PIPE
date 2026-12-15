@@ -1,0 +1,44 @@
+{
+  "source_rows": 62592,
+  "usable_pce_rows": 61452,
+  "excluded_rows": 1140,
+  "exclusion_rule": "PCE must be a single finite scalar (optional % and approximation prefix), between 0 and 100. Multi-result/range statements are not assigned invented targets.",
+  "no_duplicate_detection": true,
+  "no_duplicate_removal": true,
+  "synthetic_rows_added": 0,
+  "synthetic_rows_by_split": {
+    "train": 0,
+    "validation": 0,
+    "test": 0
+  },
+  "validation_evaluation_n": 9218,
+  "test_evaluation_n": 9218,
+  "synthetic_generation": "No locally interpolated records are generated.",
+  "split": "Random rows: 70% train / 15% validation / 15% test; no source grouping",
+  "seed": 42,
+  "train_n": 43016,
+  "validation_n": 9218,
+  "test_n": 9218,
+  "feature_n": 77,
+  "categorical_n": 23,
+  "excluded_predictors": [
+    "voc_V",
+    "jsc_mA_cm2",
+    "fill_factor_pct",
+    "steady_state_pce_pct",
+    "hysteresis_index",
+    "eqe_integrated_jsc_mA_cm2",
+    "identifiers",
+    "source_id",
+    "source_location",
+    "notes",
+    "publication_date"
+  ],
+  "limitations": [
+    "Random row evaluation can share papers and related measurements across splits; it does not establish performance on unseen papers or laboratories.",
+    "Importance and interaction values describe predictive associations, not causal effects.",
+    "Missing additive data does not prove no additive was used.",
+    "Unknown precursor and stage details remain unknown; stage summaries mean last/max KNOWN stage only."
+  ],
+  "source_sha256": "c3e6a6ab606f82a794720b8531abecf68577ac871ab2619557d50babd7d34209"
+}

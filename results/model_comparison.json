@@ -1,0 +1,102 @@
+[
+  {
+    "model": "LightGBM leaves31",
+    "parameters": {
+      "num_leaves": 31,
+      "learning_rate": 0.04,
+      "min_child_samples": 35,
+      "reg_lambda": 4.0
+    },
+    "best_iteration": 5999,
+    "validation": {
+      "r2": 0.7983465132967976,
+      "mae_pp": 1.8651815575197348,
+      "rmse_pp": 2.6876560076504448
+    },
+    "seconds": 36.36961483955383,
+    "training_device": "GPU 0",
+    "training_rows": 43016,
+    "validation_rows": 9218,
+    "test": {
+      "r2": 0.8035714407444062,
+      "mae_pp": 1.8512440679568087,
+      "rmse_pp": 2.6547376019932165
+    },
+    "selected_on_validation": false
+  },
+  {
+    "model": "LightGBM leaves63",
+    "parameters": {
+      "num_leaves": 63,
+      "learning_rate": 0.035,
+      "min_child_samples": 25,
+      "reg_lambda": 5.0
+    },
+    "best_iteration": 3611,
+    "validation": {
+      "r2": 0.8024206525036293,
+      "mae_pp": 1.8259043569400744,
+      "rmse_pp": 2.6603672220717125
+    },
+    "seconds": 42.523069858551025,
+    "training_device": "GPU 0",
+    "training_rows": 43016,
+    "validation_rows": 9218,
+    "test": {
+      "r2": 0.8086230028515792,
+      "mae_pp": 1.8084971958673337,
+      "rmse_pp": 2.620379261216164
+    },
+    "selected_on_validation": false
+  },
+  {
+    "model": "LightGBM leaves127",
+    "parameters": {
+      "num_leaves": 127,
+      "learning_rate": 0.025,
+      "min_child_samples": 25,
+      "reg_lambda": 8.0
+    },
+    "best_iteration": 2715,
+    "validation": {
+      "r2": 0.8047319518956776,
+      "mae_pp": 1.807920643735578,
+      "rmse_pp": 2.644760849805378
+    },
+    "seconds": 60.165963649749756,
+    "training_device": "GPU 0",
+    "training_rows": 43016,
+    "validation_rows": 9218,
+    "test": {
+      "r2": 0.8101894292820488,
+      "mae_pp": 1.796194258416811,
+      "rmse_pp": 2.6096332857937887
+    },
+    "selected_on_validation": false
+  },
+  {
+    "model": "LightGBM leaves255",
+    "parameters": {
+      "num_leaves": 255,
+      "learning_rate": 0.02,
+      "min_child_samples": 40,
+      "reg_lambda": 12.0
+    },
+    "best_iteration": 2201,
+    "validation": {
+      "r2": 0.8051822308249204,
+      "mae_pp": 1.8015279025690716,
+      "rmse_pp": 2.6417097428368495
+    },
+    "seconds": 91.31965684890747,
+    "training_device": "GPU 0",
+    "training_rows": 43016,
+    "validation_rows": 9218,
+    "test": {
+      "r2": 0.8113923089990682,
+      "mae_pp": 1.7840933139252846,
+      "rmse_pp": 2.6013511757816636
+    },
+    "selected_on_validation": true
+  }
+]
